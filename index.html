@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h1>Todo app</h1>
+
+    {{todo}}
+
+    <form action="/add" method="post">
+        <input type="text" name="todo">
+        <input type="text" name="des">
+        <input type="submit">
+    
+    </form>
+
+    <ul>
+        {% for i in todo %}
+        <li>
+            <h2>{{i.get('todo')}}</h2>
+            <p>{{i.get('des')}}</p>
+        </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
